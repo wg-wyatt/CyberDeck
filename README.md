@@ -30,8 +30,9 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - x86-compatible architecture
 - Processing capability
 - Interchangeable processing and memory components
-- Processing power?
-- Memory storage?
+- 32 GB DDR5-compatible dual-channel RAM
+- Reimagible SSD
+- Processor: 8 cores, 16 threads, 2000 GB6 single-thread performance, 12000 GB6 multicore performance, 20 MB L3 cache, 20 W sustained power, DDR5 memory controller, same + IOMMU, integrated graphics, instruction sets AVX2
 
 ### Electrical Integration Requirements
 - Custom motherboard designed for interchangeable component interfacing
