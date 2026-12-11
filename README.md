@@ -40,15 +40,14 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - Regulates and distributes power from a rechargeable battery
 - accessible diagnostics and programming interfaces
 - Supports modular hardware expansion
-- Dedicated microcontroller for system management?
-- Hardware-level power controls?
-- External debug interfaces?
+- Dedicated microcontroller for system management
+- External debug interfaces
 
 ### Power management
-- battery hours?
-- Rechargeable to full battery by USB-C within X hours
+- 6 hours of runtime
+- Rechargeable to full battery by USB-C within 3 hours recharge
 - Provide regulated power to all internal systems
-- Battery runtime telemetry that measures charge state, battery health, remaining operating time, etc.
+- Battery runtime telemetry that measures charge state, battery health, remaining operating time
 - Protect against overcurrent, overtemperature, and undervoltage.
 - Provide controlled shutdown when battery capacity becomes insufficient
 - Interchangeable battery packs
