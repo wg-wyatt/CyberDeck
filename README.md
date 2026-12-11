@@ -32,7 +32,7 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - Interchangeable processing and memory components
 - 32 GB DDR5-compatible dual-channel RAM
 - Reimagible SSD
-- Processor: 8 cores, 16 threads, 2000 GB6 single-thread performance, 12000 GB6 multicore performance, 20 MB L3 cache, 20 W sustained power, DDR5 memory controller, same + IOMMU, integrated graphics, instruction sets AVX2
+- Processor: 8 cores, 16 threads, a Geekbench 6 single-thread performance score of 2000, a Geekbench 6 multicore performance score of 12000, 20 MB L3 cache, 20 W sustained power, DDR5 memory controller, same + IOMMU, integrated graphics, instruction sets AVX2
 
 ### Electrical Integration Requirements
 - Custom motherboard designed for interchangeable component interfacing
@@ -53,13 +53,13 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - Interchangeable battery packs
 
 ### Mechanical Requirements
-- Thermal system maintains operating temperature between?
+- Thermal system maintains operating temperature under 80C
 - Dissipates processor and power electronics heat with minimal system impact
-- Maximum weight of?
-- Dimensions?
-- Meets an ingress protection rating of IP 57 per IEC
-- Can withstand a maximum load of?
-- Can withstand dynamic loading of ? associated with drops and impacts
+- Maximum weight of 5lbs
+- Max footprint of 256 in^2
+- Meets an ingress protection rating of IP 55 per IEC
+- Can withstand a maximum load of 220 N (50lb)
+- Can withstand dynamic loading of 5g associated with drops and impacts
 
 ### Human Interface
 - Provides text and command input
