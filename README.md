@@ -28,11 +28,11 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 ### Computational and Processing Requirements
 - Execute a Linux-based OS
 - x86-compatible architecture
-- Processing capability
 - Interchangeable processing and memory components
-- 32 GB DDR5-compatible dual-channel RAM
-- Reimagible SSD
-- Processor: 8 cores, 16 threads, a Geekbench 6 single-thread performance score of 2000, a Geekbench 6 multicore performance score of 12000, 20 MB L3 cache, 20 W sustained power, DDR5 memory controller, same + IOMMU, integrated graphics, instruction sets AVX2
+- 32 GB minimum, dual-channel, DDR5, expandable to 64 GB
+- Interchangeable SSD memory units
+- Processor: 8 cores, 16 threads, a Geekbench 6 single-thread performance score of 2000, 20 MB L3 cache, 20 W sustained power, DDR5 memory controller, integrated graphics, instruction sets AVX2
+- Hardware-assisted virtualization (VT-x / AMD-V) and IOMMU (VT-d / AMD-Vi) support, exposed and configurable in system firmware (BIOS/UEFI).
 
 ### Electrical Integration Requirements
 - Custom motherboard designed for interchangeable component interfacing
@@ -44,21 +44,22 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - External debug interfaces
 
 ### Power management
-- 6 hours of runtime
-- Rechargeable to full battery by USB-C within 3 hours recharge
+- 6 hours of runtime under continuous mixed operation consisting of software compilation/IDE use, one active virtual machine, active Wi-Fi/Ethernet networking, display brightness at 50% (or ~200–250 nits), and ambient temperature of 20–25°C
+- Rechargeable to full battery by USB-C within 3 hours of recharging with system off
 - Provide regulated power to all internal systems
-- Battery runtime telemetry that measures charge state, battery health, remaining operating time
+- Battery runtime telemetry that measures charge state, battery health, and remaining operating time
 - Protect against overcurrent, overtemperature, and undervoltage.
 - Provide controlled shutdown when battery capacity becomes insufficient
 - Interchangeable battery packs
 
 ### Mechanical Requirements
-- Thermal system maintains operating temperature under 80C
+- Thermal system maintains CPU operating temperature under 80C during sustained workload
+- All processing and power components operate within rated temperature during sustained workload
 - Dissipates processor and power electronics heat with minimal system impact
-- Maximum weight of 5lbs
+- Maximum weight of 8lbs
 - Max footprint of 256 in^2
 - Meets an ingress protection rating of IP 55 per IEC
-- Can withstand a maximum load of 220 N (50lb)
+- Enclosure shall withstand a 1000 N (220 lbs) static load uniformly distributed across the top surface, supported evenly across the bottom surface, for a minimum of 60 seconds without permanent deformation, structural cracking, or functional interference.
 - Can withstand dynamic loading of 5g associated with drops and impacts
 
 ### Human Interface
@@ -72,7 +73,7 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 
 ### Networking, communications and instrumentation
 - Ethernet, USB, and USB-C interfaces for component interaction and networking
-- WiFI, Bluetooth, and shortwave RF compatible
+- WiFI, Bluetooth, and external shortwave RF unit compatible
 - Can accommodate Ethernet, CAN bus, UART, SPI, and I2C communication protocols
 - Can acquire GNSS signals as needed
 - Possesses a basic external interface package with modular attachments to support product development 
@@ -81,10 +82,10 @@ The design will emphasize modularity, serviceability, power efficiency, and mech
 - Boot independently into Linux
 - Support software installation and component management
 - Support development software environments
-- Provide hardware interface access
+- Provide hardware interface access for GPIO, serial interfaces, buses, and peripheral controllers
 - Support visualization for system interfacing
 - Support offline operation
-- Support server management
+- Support remote and local server management
 - Provide recovery system and restoration
 
 ### Manufacturing and Serviceability
